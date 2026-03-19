@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:gravity="center"
+    android:background="#121212">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Estimasi Tamat Game"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:layout_marginBottom="40dp"/>
+
+    <EditText
+        android:id="@+id/inputTotalJam"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:hint="Total Waktu Gameplay (Jam)"
+        android:textColorHint="#888888"
+        android:textColor="#FFFFFF"
+        android:inputType="numberDecimal"
+        android:background="#2C2C2C"
+        android:paddingHorizontal="16dp"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/inputJamPerHari"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:hint="Rata-rata Main Per Hari (Jam)"
+        android:textColorHint="#888888"
+        android:textColor="#FFFFFF"
+        android:inputType="numberDecimal"
+        android:background="#2C2C2C"
+        android:paddingHorizontal="16dp" />
+
+    <Button
+        android:id="@+id/btnHitung"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="32dp"
+        android:text="HITUNG HARI"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        app:backgroundTint="#DA291C"
+        app:cornerRadius="12dp"/>
+
+    <TextView
+        android:id="@+id/teksHasil"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="..."
+        android:textColor="#FFC107"
+        android:textAlignment="center"
+        android:textSize="20sp"/>
+
+</LinearLayout>
